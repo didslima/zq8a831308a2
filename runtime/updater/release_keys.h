@@ -8,7 +8,7 @@
 
 namespace snap_update {
 
-inline constexpr const char *kReleaseKeyCurrent = "51dd3e25d237144b35239c96e414dc04a0b8f5d9c04f4181d77606e25534662b";
+inline constexpr const char *kReleaseKeyCurrent = "832dce11791e4050031abed873140961d98e105495f7698fe69ef060696d0d14";
 inline constexpr const char *kReleaseKeyNext = "";
 
 }  // namespace snap_update
